@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* Prevent font-size from being too small on mobile */
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Smooth tap highlight off */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Make buttons feel native */
+button {
+  touch-action: manipulation;
+}
